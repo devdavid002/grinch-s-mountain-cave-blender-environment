@@ -2,6 +2,22 @@
 
 An original, game-ready mountain cave home for GTA V / FiveM: the hideaway of a reclusive bell-founder, cut into a basalt mountain. Scale is 1 unit = 1 m. South (-Y) is the entrance.
 
+## Preview
+
+![Mountain exterior and entrance](renders/01_exterior.jpg)
+
+| | |
+|---|---|
+| ![Cave mouth](renders/02_mouth.jpg)<br>Cave mouth | ![Great hall](renders/03_hall_entry.jpg)<br>Great hall |
+| ![Bell hearth](renders/04_hearth.jpg)<br>Bell hearth | ![Ring gallery](renders/05_gallery.jpg)<br>Ring gallery |
+| ![Kitchen](renders/06_kitchen.jpg)<br>Kitchen | ![Foundry](renders/07_foundry.jpg)<br>Foundry |
+| ![Bedroom](renders/08_bedroom.jpg)<br>Bedroom | ![Library](renders/09_library.jpg)<br>Library |
+| ![View from the crow's nest](renders/10_nest.jpg)<br>View from the crow's nest | ![Carillon](renders/11_carillon.jpg)<br>Carillon |
+
+These are Blender Cycles renders, not in-game screenshots.
+
+## Layout
+
 | Level | Areas |
 |---|---|
 | Ground (z 0) | Cave mouth and terrace, entry hall, great hall with the bell hearth, carillon, kitchen, pantry, foundry |
